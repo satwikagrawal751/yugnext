@@ -1,6 +1,3 @@
-
-/* GENERAL */
-
 * {
     margin: 0;
     padding: 0;
@@ -12,443 +9,151 @@ html {
 }
 
 body {
-    background-color: #101923;
-    color: #F5F0DF;
-    font-family: 'Segoe UI', sans-serif;
+    background-color: #eeeeee;
+    color: #222222;
+    font-family: Arial, sans-serif;
 }
 
-a {
-    text-decoration: none;
-    color: inherit;
-}
+/* Navigation */
 
-
-/* NAVBAR */
-
-#navbar {
+nav {
+    background-color: #d5d5d5;
+    padding: 20px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 35px;
-
-    position: sticky;
-    top: 15px;
-    z-index: 10;
-
-    width: 85%;
-    margin: 15px auto;
-    padding: 14px 25px;
-
-    background: rgba(158, 179, 194, 0.15);
-    border: 1px solid rgba(158, 179, 194, 0.2);
-    border-radius: 50px;
-    backdrop-filter: blur(12px);
+    gap: 30px;
 }
 
-#navbar a {
-    font-size: 14px;
-    color: #F5F0DF;
-    transition: 0.3s;
-}
-
-#navbar a:hover {
-    color: #9EB3C2;
-}
-
-#logo {
-    font-size: 23px !important;
-    font-weight: bold;
+nav h2 {
     margin-right: auto;
-    font-family: 'Trebuchet MS', sans-serif;
+    color: #315b80;
 }
 
-
-/* HERO SECTION */
-
-#hero {
-    width: 85%;
-    margin: 65px auto 120px;
-}
-
-#firstline {
-    font-family: Consolas, monospace;
-    font-size: 35px;
-    margin-bottom: 45px;
-    color: #9EB3C2;
-}
-
-.hero-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 50px;
-}
-
-.intro {
-    flex: 1;
-}
-
-.intro h1 {
-    font-family: 'Trebuchet MS', sans-serif;
-    font-size: clamp(35px, 4.5vw, 58px);
-    line-height: 1.2;
-    margin-bottom: 5px;
-}
-
-.introp {
-    max-width: 480px;
-    margin-top: 25px;
-    font-size: 16px;
-    line-height: 1.8;
-    color: #C4CED4;
-}
-
-#buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 35px;
-}
-
-.btn {
-    padding: 14px 22px;
-    border-radius: 30px;
-    font-size: 14px;
-    transition: 0.3s;
-}
-
-.primary {
-    background-color: #21295c;
-    border: 1px solid #21295c;
-}
-
-.secondary {
-    background-color: transparent;
-    border: 1px solid #9EB3C2;
-}
-
-.btn:hover {
-    transform: translateY(-3px);
-}
-
-
-/* TERMINAL BOX */
-
-#maccode {
-    width: 420px;
-    max-width: 100%;
-    background-color: #192A38;
-    border: 1px solid #344B5B;
-    border-radius: 18px;
-    overflow: hidden;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
-}
-
-#mac {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    padding: 18px 20px;
-    background-color: #223746;
-    border-bottom: 1px solid #344B5B;
-}
-
-#mac h3 {
+nav a {
+    text-decoration: none;
+    color: #222222;
     font-size: 15px;
-    font-family: Consolas, monospace;
 }
 
-#dots {
-    display: flex;
-    gap: 7px;
+nav a:hover {
+    color: #315b80;
 }
 
-#dots span {
-    height: 11px;
-    width: 11px;
-    border-radius: 50%;
+/* Home */
+
+#home {
+    padding: 100px 10%;
+    min-height: 400px;
 }
 
-#red {
-    background-color: #FF5F57;
+#home h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
 }
 
-#yellow {
-    background-color: #FEBC2E;
+#home h2 {
+    color: #315b80;
+    margin-bottom: 20px;
 }
 
-#green {
-    background-color: #28C840;
+#home p {
+    max-width: 550px;
+    line-height: 1.7;
+    margin-bottom: 25px;
 }
 
-#code {
-    padding: 25px 20px;
-}
-
-.stats {
-    font-family: Consolas, monospace;
-    font-size: 12px;
-    color: #9EB3C2;
-    line-height: 2.5;
-    overflow-wrap: anywhere;
-}
-
-
-/* ABOUT SECTION */
-
-#about {
-    width: 85%;
-    margin: 0 auto;
-    padding: 70px 0 100px;
-    border-top: 1px solid #344B5B;
-}
-
-.about-heading span {
-    font-family: Consolas, monospace;
-    font-size: 13px;
-    color: #9EB3C2;
-}
-
-.about-heading h2 {
-    font-family: 'Trebuchet MS', sans-serif;
-    font-size: clamp(40px, 5vw, 60px);
-    margin-top: 18px;
-    margin-bottom: 55px;
-    color: #F5F0DF;
-}
-
-
-/* ABOUT LEFT + RIGHT LAYOUT */
-
-.about-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 60px;
-}
-
-.about-left {
-    flex: 1;
-    max-width: 560px;
-}
-
-.about-left h3 {
-    font-family: 'cursive', sans-serif;
-    font-size: 27px;
-    line-height: 1.5;
-    margin-left: 10px;
-}
-
-.about-left p {
-    font-family: 'Segoe UI', sans-serif;
-    font-size: 15px;
-    line-height: 1.9;
-    color: #C4CED4;
-    margin-top: 22px;
-}
-
-.about-quote {
-    display: flex;
-    align-items: stretch;
-    gap: 12px;
-    margin-top: 25px;
-}
-
-.about-quote span {
-    width: 3px;
-    min-width: 3px;
-    background-color: #9EB3C2;
+.button {
+    display: inline-block;
+    background-color: #315b80;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
     border-radius: 5px;
 }
 
-.about-quote p {
-    margin: 0;
-    font-family: Georgia, serif;
-    font-size: 14px;
-    font-style: italic;
+.button:hover {
+    background-color: #234360;
 }
 
+/* About */
 
-/* RIGHT INFORMATION BOX */
+section:not(#home) {
+    padding: 60px 10%;
+}
 
-.about-right {
-    flex: 1;
+section h2 {
+    margin-bottom: 25px;
+    color: #315b80;
+}
+
+#about p {
+    max-width: 750px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Skills */
+
+.skills-list {
     display: flex;
-    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
-.info-card {
-    width: 100%;
-    max-width: 430px;
-    padding: 30px;
-
-    background-color: #192A38;
-    border: 1px solid #344B5B;
-    border-radius: 20px;
-
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+.skills-list div {
+    background-color: #d5d5d5;
+    padding: 15px 25px;
+    border-radius: 5px;
 }
 
-.info-card > h3 {
-    font-family: 'Segoe UI', sans-serif;
-    font-size: 14px;
-    letter-spacing: 2px;
-    color: #9EB3C2;
-    margin-bottom: 30px;
-}
+/* Projects */
 
-.info-item {
-    padding: 20px 0;
-    border-top: 1px solid #344B5B;
-}
-
-.info-item span {
-    font-family: Consolas, monospace;
-    font-size: 11px;
-    letter-spacing: 1px;
-    color: #9EB3C2;
-}
-
-.info-item h4 {
-    font-family: 'Trebuchet MS', sans-serif;
-    font-size: 19px;
-    margin-top: 10px;
-}
-
-.info-item p {
-    font-family: 'Segoe UI', sans-serif;
-    font-size: 13px;
-    color: #AAB9C3;
-    margin-top: 7px;
-}
-
-
-/* BOTTOM THREE CARDS */
-
-.about-bottom {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin-top: 65px;
-}
-
-.about-mini-card {
+.project {
+    background-color: #d5d5d5;
     padding: 25px;
-    background-color: #192A38;
-    border: 1px solid #344B5B;
-    border-radius: 16px;
-    transition: 0.3s;
+    max-width: 500px;
+    border-radius: 5px;
 }
 
-.about-mini-card:hover {
-    transform: translateY(-5px);
-    border-color: #9EB3C2;
+.project h3 {
+    margin-bottom: 12px;
 }
 
-.about-mini-card span {
-    font-family: Consolas, monospace;
-    color: #9EB3C2;
-    font-size: 12px;
+.project p {
+    line-height: 1.6;
 }
 
-.about-mini-card h4 {
-    font-family: 'Trebuchet MS', sans-serif;
-    font-size: 20px;
-    margin-top: 18px;
+/* Footer */
+
+footer {
+    background-color: #d5d5d5;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
 }
 
-.about-mini-card p {
-    font-family: 'Segoe UI', sans-serif;
-    font-size: 14px;
-    line-height: 1.7;
-    color: #AAB9C3;
-    margin-top: 10px;
-}
+/* Mobile screen */
 
+@media (max-width: 600px) {
 
-/* RESPONSIVE DESIGN */
-
-@media (max-width: 850px) {
-
-    #navbar {
+    nav {
+        flex-wrap: wrap;
         gap: 15px;
-        width: 92%;
-        padding: 14px 18px;
     }
 
-    #navbar a {
-        font-size: 12px;
-    }
-
-    #logo {
-        font-size: 19px !important;
-    }
-
-    #hero,
-    #about {
-        width: 90%;
-    }
-
-    .hero-content {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    #maccode {
+    nav h2 {
         width: 100%;
     }
 
-    .about-content {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 40px;
+    #home {
+        padding: 70px 7%;
     }
 
-    .about-left {
-        max-width: 100%;
+    #home h1 {
+        font-size: 30px;
     }
 
-    .about-right {
-        justify-content: flex-start;
-    }
-
-    .info-card {
-        max-width: 100%;
-    }
-}
-
-@media (max-width: 550px) {
-
-    #navbar {
-        gap: 12px;
-        overflow-x: auto;
-    }
-
-    #navbar a {
-        white-space: nowrap;
-    }
-
-    #logo {
-        display: none;
-    }
-
-    #hero {
-        margin-top: 45px;
-    }
-
-    .intro h1 {
-        font-size: 36px;
-    }
-
-    .about-bottom {
-        grid-template-columns: 1fr;
-    }
-
-    .about-heading h2 {
-        font-size: 42px;
-    }
-
-    .about-left h3 {
-        font-size: 23px;
+    section:not(#home) {
+        padding: 45px 7%;
     }
 }
